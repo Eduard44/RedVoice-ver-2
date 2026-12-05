@@ -15,3 +15,7 @@ One short entry per decision: date, choice, why.
 - **2026-12-05 — Name RedVoice, simple red logo, MIT licence for the code.** Support link decided later (spot reserved).
 - **2026-12-05 — Audience:** owner first, public free download later.
 - **2026-12-05 — Updates:** once per milestone. PC helper session only with the owner's OK each time.
+- **2026-12-05 — Second model: Qwen3-TTS 1.7B (Apache 2.0)** through qwentts.cpp. It's from the same author as the OmniVoice engine, runs on Vulkan, clones voices and can design new ones. Details in `docs/MODELS.md`.
+- **2026-12-05 — Screens are plain HTML, CSS and JavaScript, with no framework and no build step.** There are fewer parts that can break on the build machine (the old app's installer broke inside its UI framework).
+- **2026-12-05 — Installed per user, no admin rights.** Data and models live in `%LOCALAPPDATA%\RedVoice`.
+- **2026-12-05 — Model files are pinned to an exact revision and checked with SHA-256** after download. Interrupted downloads resume.
