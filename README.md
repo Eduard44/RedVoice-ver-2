@@ -10,8 +10,12 @@ Record or import a short clip of a voice, type a line, and RedVoice speaks it in
 
 ## Status
 
-Early work. The plan and milestones are in [docs/MASTER-PROMPT.md](docs/MASTER-PROMPT.md).
+Milestone 1: the app window, a graphics card check and the speech model download. The plan and milestones are in [docs/MASTER-PROMPT.md](docs/MASTER-PROMPT.md). Test steps are in [docs/TESTS.md](docs/TESTS.md).
+
+## Download
+
+Windows installers are built automatically. Open the **Actions** tab, pick the newest green **Build Windows installer** run, and download **RedVoice-installer** under Artifacts.
 
 ## Licence
 
-The licence for the RedVoice code is not chosen yet. The speech model RedVoice downloads has its own licence, which the app shows before it downloads anything.
+The RedVoice code is under the [MIT licence](LICENSE). The speech models have their own licences, which the app shows before it downloads anything (see [docs/MODELS.md](docs/MODELS.md)). OmniVoice is for non-commercial use only; Qwen3-TTS allows commercial use.
